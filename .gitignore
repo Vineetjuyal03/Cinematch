@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Data & pickle files
+data/*.csv
+*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
